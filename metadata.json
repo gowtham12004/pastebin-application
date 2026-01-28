@@ -1,0 +1,5 @@
+{
+  "name": "Pastebin-Lite",
+  "description": "A high-performance, minimalist pastebin clone with time-based expiry and view-count constraints. Built to meet strict API requirements and deterministic testing standards.",
+  "requestFramePermissions": []
+}
